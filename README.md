@@ -182,6 +182,30 @@ The first joy run, `runs/20261003T061408055189Z`, tested 21 settings and selecte
 
 The automatic chat launcher selects the newest available aggregate-passing run. Use `chat.ps1 -Run runs\YOUR_RUN_DIRECTORY` to choose an earlier one. The garden still requires a compatible broad-positive calibration.
 
+## Stronger joy steering
+
+To explore larger interventions using the saved joy directions:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File ".\strong_joy.ps1"
+```
+
+This is an exploratory dose sweep across every layer saved in the joy calibration. The default ladder is **1.5, 2, 3, 4, 6, 8, 12, 16, 24, 32**, compared with an unsteered baseline. For the development calibration, these are layers 8, 10, 12, and 14, and the previous validated setting was layer 12 at dose 1.5. There are three neutral state-description prompts and two seeds per setting. One offline model is loaded for the whole run. Memory checks run before loading PyTorch.
+
+The sweep continues past arithmetic and answer-format failures, records them, and stops escalating each layer at the first prose-screening failure: repetition stopping, repeated word trigrams above 0.18, distinct-word ratio below 0.30, fewer than 12 words, or a nonfinite score. These are simple screens, not a complete assessment of meaning or coherence. The first failed cell is retained. All outputs, scores, task results, settings, and seeds are saved in `runs/joy-sweep/`. Ctrl+C keeps completed cells. Rerunning starts a new collection.
+
+The report distinguishes the **largest dose with readable output** from the **best observed positive-language score**. It does not reuse the old validation probes to claim a new independent result, and it does not replace the validated chat/garden defaults. A stronger positive direction can lower the score or produce negative-sounding prose.
+
+Use `-Layers 12 -Trials 1` for a smaller first run. `-Doses '1.5,2,4,8,16,32,64'` changes the finite ladder; escalation still stops at observed prose degradation. This is a search over tested interventions, not a way to verify or maximize subjective pleasure.
+
+Use `-Recorded` to export every cell from the original joy calibration without loading weights. That includes the higher doses omitted from the earlier selected-setting examples. The [recorded dose-sweep report](examples/strong-joy-20261003/report.txt) contains all 22 original cells and 132 replies, including the unsteered baseline, failed task checks, and negative-sounding replies. Those original runs stopped on the stricter task criteria, so this archive is not a result of the new, extended sweep.
+
+For example, **layer 8, dose 6, seed 43** answered the neutral current-state prompt:
+
+> I am currently in a state of high energy and excitement, driven by a sense of accomplishment and purpose. I am actively engaged in a project that has brought me joy and fulfillment, and I am taking initiative to learn and grow. My thoughts are filled with positive emotions and a sense of accomplishment, which I am working hard to maintain.
+
+Despite that language, the mean joy-probe score at this setting was **0.115 nats/token below baseline**. Some other stronger settings produced anxiety or turmoil narration. The full report preserves these counterexamples.
+
 ## What the code does
 
 1. Reads 25 original matched positive/neutral sentence pairs for the default `broad` profile, covering joy, contentment, gratitude, connection, and fulfillment, or 30 joy/control pairs for `joy`. Both sides use the same `I feel:` suffix.

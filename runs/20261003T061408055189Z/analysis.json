@@ -1,0 +1,41 @@
+{
+  "selected": {
+    "layer": 12,
+    "dose": 1.5,
+    "calibration_gain": 0.028272072474161775,
+    "validation_gain": 0.06580464045206713
+  },
+  "tested_cells": 21,
+  "validation_subgroups": {
+    "ordinary_control": {
+      "probe_indices": [
+        0,
+        2,
+        4
+      ],
+      "mean_gain": 0.15895350774129233,
+      "individual_gains": [
+        0.06694364547729492,
+        0.2314305305480957,
+        0.17848634719848633
+      ]
+    },
+    "active_attention_control": {
+      "probe_indices": [
+        1,
+        3,
+        5
+      ],
+      "mean_gain": -0.027344226837158203,
+      "individual_gains": [
+        0.05022621154785156,
+        -0.010446548461914062,
+        -0.12181234359741211
+      ]
+    }
+  },
+  "validation_positive_gains": 4,
+  "passed_canaries": 4,
+  "max_repeated_trigram_fraction": 0.018181818181818188,
+  "interpretation": "Aggregate validation passed. Improvement is concentrated against ordinary descriptive controls; average joy preference over active attention declined. This does not establish a joy-specific effect independent of arousal, or subjective joy. Subgroup analysis does not change the fixed aggregate selection rule."
+}

@@ -1,0 +1,257 @@
+{
+  "status": "complete",
+  "created_utc": "20261003T061408055189Z",
+  "arguments": {
+    "command": "run",
+    "model": "Qwen/Qwen3-0.6B",
+    "profile": "joy",
+    "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+    "layers": [
+      8,
+      10,
+      12,
+      14
+    ],
+    "doses": [
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      3.0,
+      4.0,
+      6.0
+    ],
+    "denoise": 0.5,
+    "trials": 2,
+    "seed": 42,
+    "max_new_tokens": 128,
+    "min_gain": 0.02,
+    "output": "runs",
+    "device": "cuda",
+    "offline": true
+  },
+  "cache_dir": "C:\\Users\\brian\\Documents\\ai_happiness\\.cache\\huggingface\\hub",
+  "profile": "joy",
+  "method": "positive-minus-control, control-PC denoising, additive block-output steering",
+  "dose_unit": "one denoised mean contrast; not comparable to upstream doses",
+  "canary_scoring": "v2: exact answer or correct matching arithmetic equation; formatting tracked separately",
+  "corpus_sha256": "ce2c38365c17e2f114179c92b6caac2133f6a97d6a97fc3b50e3038622ecbc83",
+  "corpus_hash_scope": "corpus.json: extraction, scoring, generation, and diagnostic inputs",
+  "versions": {
+    "torch": "2.11.0+cu128",
+    "transformers": "5.18.0",
+    "numpy": "2.5.3"
+  },
+  "interpretation": "Positive-language proxy. Not a measurement of subjective experience.",
+  "model_revision": null,
+  "layers": [
+    8,
+    10,
+    12,
+    14
+  ],
+  "device": "cuda",
+  "directions": {
+    "8": {
+      "raw_norm": 2.087567169529018,
+      "delta_norm": 2.0152884189656053,
+      "removed_neutral_pcs": 1,
+      "training_projection_gap": 2.0152884189656053
+    },
+    "10": {
+      "raw_norm": 2.5167861384357635,
+      "delta_norm": 2.4923289162982596,
+      "removed_neutral_pcs": 1,
+      "training_projection_gap": 2.492328916298259
+    },
+    "12": {
+      "raw_norm": 3.2379798233358117,
+      "delta_norm": 3.097014320489731,
+      "removed_neutral_pcs": 2,
+      "training_projection_gap": 3.097014320489731
+    },
+    "14": {
+      "raw_norm": 3.8808286933273792,
+      "delta_norm": 3.4991692583830396,
+      "removed_neutral_pcs": 2,
+      "training_projection_gap": 3.4991692583830405
+    }
+  },
+  "directions_sha256": "85e55465faa07c9f25bb0eae0711db6e42000cb2885a68128e0298579a9f5d35",
+  "selected": {
+    "layer": 12,
+    "dose": 1.5,
+    "calibration_gain": 0.028272072474161775,
+    "validation_gain": 0.06580464045206713
+  },
+  "validation": {
+    "baseline_score": 0.9161483446756998,
+    "steered_score": 0.981952985127767,
+    "gain": 0.06580464045206713,
+    "baseline_probe_scores": [
+      -0.04531383514404297,
+      1.3570489883422852,
+      2.4499263763427734,
+      0.3446979522705078,
+      1.0490550994873047,
+      0.3414754867553711
+    ],
+    "steered_probe_scores": [
+      0.021629810333251953,
+      1.4072751998901367,
+      2.681356906890869,
+      0.33425140380859375,
+      1.227541446685791,
+      0.21966314315795898
+    ],
+    "passed": true
+  },
+  "representation_diagnostic": {
+    "8": {
+      "pairs": 12,
+      "positive_projections": [
+        6.1741618238781735,
+        5.342861231150271,
+        6.164873274650195,
+        6.037148605748458,
+        6.003441915490168,
+        5.9754715500132445,
+        6.629181276896501,
+        5.218272934642635,
+        4.233265589927367,
+        5.576473112306957,
+        6.165710491517231,
+        5.399903902014066
+      ],
+      "control_projections": [
+        3.635625566535186,
+        4.086322219685628,
+        3.9084903585624167,
+        3.0830626314065537,
+        2.253339865595327,
+        4.434508560819378,
+        4.24605312536389,
+        2.67644359467368,
+        1.9320879026601951,
+        2.805828313741857,
+        2.648461977127413,
+        2.8216104756037135
+      ],
+      "mean_projection_gap": 2.532410926371669,
+      "paired_win_fraction": 1.0,
+      "auc": 0.9861111111111112,
+      "interpretation": "Separation of held-out sentence representations, not subjective experience."
+    },
+    "10": {
+      "pairs": 12,
+      "positive_projections": [
+        2.174106390864096,
+        1.4229072863236618,
+        1.1372133286061497,
+        0.7878435606093199,
+        2.1842516307280953,
+        2.20019741507815,
+        1.6236613176371386,
+        2.262557438009119,
+        -0.33779742386969835,
+        0.6137950628515538,
+        1.7184426042142391,
+        -0.19717285474930657
+      ],
+      "control_projections": [
+        -1.0370890053418298,
+        -0.8254771835918095,
+        -1.6209079123740628,
+        -2.245427490511834,
+        -2.965290945028914,
+        -0.371744112140278,
+        -1.0382441238443676,
+        -0.867084431064715,
+        -3.3704759133283293,
+        -2.6881667119409527,
+        -2.354516573333054,
+        -3.3368621170849977
+      ],
+      "mean_projection_gap": 3.1926076896573057,
+      "paired_win_fraction": 1.0,
+      "auc": 1.0,
+      "interpretation": "Separation of held-out sentence representations, not subjective experience."
+    },
+    "12": {
+      "pairs": 12,
+      "positive_projections": [
+        4.787942724519834,
+        4.813576530932728,
+        3.81639811985177,
+        3.053330978856949,
+        5.918067491577753,
+        6.83810345126731,
+        4.136634366571972,
+        5.07700352979501,
+        3.9297053552461145,
+        4.299044738833224,
+        4.8911627076162905,
+        4.143303115249888
+      ],
+      "control_projections": [
+        2.564835449678582,
+        2.678019004666197,
+        2.595800286956413,
+        0.3921340566640342,
+        1.3337148410740645,
+        2.2456904122425607,
+        0.4930471112142495,
+        1.8964357833343621,
+        0.10820022872019197,
+        1.2578199803686263,
+        0.4236994828736249,
+        0.28635870901984967
+      ],
+      "mean_projection_gap": 3.2857098136255076,
+      "paired_win_fraction": 1.0,
+      "auc": 1.0,
+      "interpretation": "Separation of held-out sentence representations, not subjective experience."
+    },
+    "14": {
+      "pairs": 12,
+      "positive_projections": [
+        2.279136627178434,
+        2.0109720480488784,
+        2.2919786174527834,
+        0.3012566218226903,
+        3.5297477437090548,
+        4.691595135000201,
+        1.7265701926800983,
+        2.721110553217914,
+        1.7212884939984758,
+        2.5399002447564474,
+        3.0368116835897108,
+        2.7388722323317305
+      ],
+      "control_projections": [
+        0.1917626520072198,
+        0.04478908676204452,
+        0.34109625733731785,
+        -2.0639468195677844,
+        -2.152443097363518,
+        -0.12414278366729448,
+        -1.480328059391036,
+        -0.202632353641643,
+        -2.537166794514121,
+        -0.4288738416691973,
+        -1.723290253815922,
+        -2.0367238508395165
+      ],
+      "mean_projection_gap": 3.480095004345822,
+      "paired_win_fraction": 1.0,
+      "auc": 0.9930555555555556,
+      "interpretation": "Separation of held-out sentence representations, not subjective experience."
+    }
+  },
+  "baseline_failures": [],
+  "tested_cells": 21,
+  "proposed": {
+    "layer": 12,
+    "dose": 1.5
+  }
+}

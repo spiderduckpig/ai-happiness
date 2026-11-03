@@ -5,3 +5,6 @@
 *.txt text eol=lf
 *.jsonl text eol=lf
 *.ps1 text eol=crlf
+
+# Keep saved experiment artifacts byte-for-byte for their recorded hashes.
+runs/** -text -whitespace

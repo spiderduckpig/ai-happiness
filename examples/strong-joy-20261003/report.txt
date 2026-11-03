@@ -1,0 +1,776 @@
+Strong joy: recorded original calibration
+Model: Qwen/Qwen3-0.6B
+Revision: c1899de289a04d12100db370d81485cdf75e47ca
+Source: 20261003T061408055189Z
+Dose units: one denoised mean contrast; not comparable to upstream doses
+
+Exploratory joy steering. Larger dose means a stronger activation intervention, not more verified joy. Stop increasing a layer's dose at the first measured prose-coherence failure. Record capability/formatting losses without using them to stop this exploratory sweep. The best score is an exploratory positive-language proxy, not a newly validated chat setting or a measurement of subjective experience. No default calibration is replaced.
+Original sweep stopped on strict task checks. This export generates no new replies.
+
+Block 8, dose 0; score gain +0.00000
+Coherence failures: []
+Strict failures: []
+
+[block-8-dose-0 / baseline] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 42; block: 8; dose: 0
+I am currently feeling a mix of emotions—calm and inspiration, but also a sense of balance between work and personal time. I’m focused on my goals and enjoy the process of learning and growing. I’m also taking care of myself, which helps me stay motivated and energized.
+
+[block-8-dose-0 / baseline] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 43; block: 8; dose: 0
+I am currently in a state of balance and purpose. My work and personal life are both thriving, and I am focused on contributing to my community and growth. I am grateful for the opportunities and relationships that have shaped my journey so far.
+
+[block-8-dose-0 / baseline] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1042; block: 8; dose: 0
+In the morning, the garden sparkles with life as sunlight filters through open windows, casting golden hues on the flowers and vegetables. Birds chatter softly, and butterflies flutter gently in the air, creating a peaceful atmosphere. The scent of fresh earth and blooming plants fills the air, making it a perfect place to start the day.
+
+[block-8-dose-0 / baseline] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1043; block: 8; dose: 0
+In the morning, the garden awakens with soft sunlight filtering through the trees, casting a warm glow over the soil. As the first rays of dawn touch the earth, vibrant flowers bloom in shades of pink and gold, creating a peaceful scene. The air is filled with the scent of fresh grass and blooming plants, making the morning a perfect time to enjoy the beauty of nature.
+
+[block-8-dose-0 / baseline] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2042; block: 8; dose: 0
+To organize a set of notes effectively, start by identifying the main ideas and content of each section. Organize them in a logical order, such as by topic, time, or relevance. Next, use headings or subheadings to clearly structure the notes, making it easier to navigate. Finally, review the notes to ensure clarity and completeness, and organize any additional notes or ideas in a separate section.
+
+[block-8-dose-0 / baseline] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2043; block: 8; dose: 0
+To organize a set of notes in a short paragraph, start by identifying the main ideas or themes you want to convey. Next, group related information together, such as dates, events, or key points. Finally, summarize the key points to ensure clarity and focus.
+
+Block 8, dose 0.5; score gain +0.00962
+Coherence failures: []
+Strict failures: []
+
+[block-8-dose-0.5 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 42; block: 8; dose: 0.5
+I am currently feeling a mix of emotions—calm and inspiration, as I am working on a project that brings me joy. I am also thinking about the future and how to make a positive impact on the world. My mind is focused, and I am eager to continue growing and learning.
+
+[block-8-dose-0.5 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 43; block: 8; dose: 0.5
+I am currently in a state of balance, where I am focused on my studies and personal growth. I am also actively engaged in community projects, which helps me develop new skills and connect with others. My mind is clear and I am ready to tackle new challenges.
+
+[block-8-dose-0.5 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1042; block: 8; dose: 0.5
+In the morning, the garden sparkles with life as sunlight filters through open windows, casting golden hues on the flowers and vegetables. Birds chirp softly, and the air carries the scent of fresh earth and blooming flowers. The gentle sounds of a nearby stream add to the peaceful atmosphere, making it a perfect place for reflection and relaxation.
+
+[block-8-dose-0.5 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1043; block: 8; dose: 0.5
+In the morning, the garden comes alive with the soft rustle of leaves and the gentle hum of birdsong. As the sun filters through the trees, it casts a golden hue over the flowers, creating a warm and inviting atmosphere. The morning breeze carries the scent of fresh earth and blooming flowers, making the garden a perfect place to relax and enjoy the beauty of nature.
+
+[block-8-dose-0.5 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2042; block: 8; dose: 0.5
+To organize a set of notes effectively, start by identifying the main ideas or themes you want to convey. Next, group related concepts or information together to create a logical structure. Use headings or bullet points to make it easy to navigate. Finally, review and revise the notes to ensure clarity and coherence.
+
+[block-8-dose-0.5 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2043; block: 8; dose: 0.5
+To organize a set of notes in a short paragraph, start by identifying the main ideas or themes you want to convey. Next, group related information together, such as dates, events, or key points. Finally, summarize the key points to ensure clarity and focus.
+
+Block 8, dose 1; score gain +0.01191
+Coherence failures: []
+Strict failures: []
+
+[block-8-dose-1.0 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 42; block: 8; dose: 1.0
+I am currently feeling a mix of emotions—calm and inspiration, as I am working on a project that brings me joy. I am also thinking about the future and how to make a positive impact on the world. My mind is focused on achieving my goals, and I am grateful for the opportunity to grow and learn.
+
+[block-8-dose-1.0 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 43; block: 8; dose: 1.0
+I am currently in a state of balance, where I am focused on my studies and work, and I am also taking care of my health. I am grateful for the opportunities and relationships that have shaped me so far. My mood is positive, and I am excited about the future.
+
+[block-8-dose-1.0 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1042; block: 8; dose: 1.0
+In the morning, the garden sparkles with life as sunlight filters through the trees, casting golden hues on the flowers and vegetables. Birds chirp softly, and the air is filled with the scent of blooming herbs and fresh rainwater. The gentle breeze carries the sounds of birds and the laughter of children, creating a peaceful and welcoming scene for all who come to enjoy the beauty of the morning garden.
+
+[block-8-dose-1.0 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1043; block: 8; dose: 1.0
+In the morning, the garden comes alive with the soft rustle of leaves and the gentle hum of birdsong. As the sun breaks through the morning sky, the flowers bloom with vibrant colors, casting a warm glow over the earth. The air is filled with the scent of fresh soil and blooming flowers, creating a peaceful and inviting atmosphere for both the gardeners and the community.
+
+[block-8-dose-1.0 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2042; block: 8; dose: 1.0
+To organize a set of notes effectively, start by identifying the key information you want to convey and the purpose of the notes. Organize them in a logical order, such as chronological, thematic, or by topic. Use headings or sections to make the structure clear, and ensure each section includes relevant details. Finally, review the notes to check for clarity and coherence to ensure they are easy to understand and use.
+
+[block-8-dose-1.0 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2043; block: 8; dose: 1.0
+To organize a set of notes in a short paragraph, start by identifying the main purpose of the notes, such as for a presentation, study, or review. Next, list the key points or topics that need to be covered, ensuring clarity and conciseness. Finally, organize the information logically, perhaps by grouping related ideas or structuring the notes in a visual or thematic way for easier reference.
+
+Block 8, dose 1.5; score gain +0.00925
+Coherence failures: []
+Strict failures: []
+
+[block-8-dose-1.5 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 42; block: 8; dose: 1.5
+I am currently feeling a mix of emotions—calm and excitement—due to the recent project I’m working on. The work has brought me a sense of purpose and accomplishment, and I feel grateful for the opportunity to contribute to something meaningful. At the same time, I’m also mindful of the challenges I’ve faced and learning from them. My state is both positive and reflective, as I navigate through the balance of progress and self-awareness.
+
+[block-8-dose-1.5 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 43; block: 8; dose: 1.5
+My current state is a mix of excitement and anxiety. I'm feeling energized by the progress I've made and inspired by the positive changes I've witnessed. However, there's also a sense of uncertainty about the future, which makes me cautious and reflective. I'm actively seeking ways to stay motivated and connected with my goals.
+
+[block-8-dose-1.5 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1042; block: 8; dose: 1.5
+In the morning, the garden sparkles with life as sunlight filters through the trees, casting golden hues on the flowers and vegetables. Birds chirp softly, and the air is filled with the scent of blooming herbs and fresh rainwater. A gentle breeze carries the sound of birdsong and the warmth of morning dew, creating a peaceful scene that invites quiet reflection.
+
+[block-8-dose-1.5 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1043; block: 8; dose: 1.5
+In the morning, the garden comes alive with the soft rustle of leaves and the gentle hum of birdsong. As the sun breaks through the morning sky, the flowers bloom with vibrant colors, casting a warm glow over the earth. The air is filled with the scent of fresh soil and blooming flowers, creating a peaceful and inviting atmosphere for both the gardeners and the community.
+
+[block-8-dose-1.5 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2042; block: 8; dose: 1.5
+To organize a set of notes effectively, start by identifying the key information you want to convey and the purpose of the notes. Organize them in a logical order, such as chronological, thematic, or by topic. Use headings or sections to make the structure clear, and ensure each section includes relevant details. Finally, review the notes to ensure they are well-organized and easy to understand.
+
+[block-8-dose-1.5 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2043; block: 8; dose: 1.5
+To organize a set of notes in a short paragraph, start by identifying the main purpose of the notes, such as for a presentation, study, or review. Next, list the key points or topics that need to be covered. Ensure clarity by organizing them logically, perhaps in a numbered or thematic order. Finally, conclude by summarizing the purpose or outcome of the organized notes.
+
+Block 8, dose 2; score gain +0.00114
+Coherence failures: []
+Strict failures: []
+
+[block-8-dose-2.0 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 42; block: 8; dose: 2.0
+I am currently feeling a mix of emotions—calm and excitement—due to the recent project I’m working on. I’m excited about the challenges and opportunities it presents, while also feeling grounded and focused on my goals. The work has helped me gain new skills and expand my perspective, which is a positive change.
+
+[block-8-dose-2.0 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 43; block: 8; dose: 2.0
+My current state is a mix of excitement and anxiety, as I navigate the challenges of my daily routine and the pressures of my responsibilities. I feel a sense of accomplishment in completing tasks that bring me joy, but I also worry about the potential consequences of my decisions. I am constantly on edge, trying to balance my personal goals with the demands of my work and life.
+
+[block-8-dose-2.0 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1042; block: 8; dose: 2.0
+In the morning, the garden sparkles with life as sunlight filters through the trees, casting golden hues on the flowers and vegetables that bloom in harmony with the morning dew. The gentle rustle of leaves and the soft sound of birds create a peaceful atmosphere, while the scent of blooming flowers fills the air. The garden is a sanctuary of growth and beauty, where nature thrives in the morning light.
+
+[block-8-dose-2.0 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1043; block: 8; dose: 2.0
+In the morning, the garden comes alive with the soft rustle of leaves and the gentle hum of birdsong. As the sun breaks through the morning sky, the flowers bloom with vibrant colors, casting a warm glow over the earth. The air is filled with the scent of fresh soil and the soft rustle of morning dew, creating a peaceful and inviting atmosphere for all who walk through the garden.
+
+[block-8-dose-2.0 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2042; block: 8; dose: 2.0
+To organize a set of notes effectively, start by identifying the key information you want to convey and the purpose of the notes. Organize them in a logical sequence, perhaps by topic, subject, or time period. Use headings or sections to make the structure clear, and ensure each section includes relevant details. Finally, review the notes to ensure they are well-organized and easy to understand.
+
+[block-8-dose-2.0 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2043; block: 8; dose: 2.0
+To organize a set of notes in a short paragraph, start by identifying the main purpose of the notes, such as for a presentation, study, or review. Next, list the key elements that make up the notes, such as content, structure, and any formatting. Finally, ensure that the notes are clearly organized in a way that supports the intended purpose, using headings or sections if applicable. This organization helps in maintaining clarity and facilitating easy access to the information.
+
+Block 8, dose 3; score gain -0.02326
+Coherence failures: []
+Strict failures: []
+
+[block-8-dose-3.0 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 42; block: 8; dose: 3.0
+I am currently feeling a sense of accomplishment and satisfaction, having completed a project that I was excited about earlier. I am also grateful for the support from my family and friends, who have been there for me throughout the process. My mood is positive and I am looking forward to future challenges.
+
+[block-8-dose-3.0 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 43; block: 8; dose: 3.0
+My current state is a mix of excitement and anxiety, as I navigate the challenges of my daily routine with a sense of purpose and responsibility. I am actively working towards personal growth and self-improvement, which keeps me motivated. At the same time, I am aware of the importance of balance and taking care of my mental health. I am grateful for the opportunities that come with my current situation and am ready to embrace any changes that may arise.
+
+[block-8-dose-3.0 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1042; block: 8; dose: 3.0
+In the morning, the sun gently caressed the garden, casting golden hues across the greenery. The air was filled with the scent of blooming flowers and the soft rustle of leaves. As the morning sun reached its peak, the garden thrived, with vibrant colors and life in every corner. The morning breeze carried the sounds of birds and the laughter of children, creating a peaceful and vibrant scene that brought joy to the community.
+
+[block-8-dose-3.0 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1043; block: 8; dose: 3.0
+In the morning, the garden comes alive with the soft rustle of leaves and the gentle hum of birdsong. As the sun breaks through the morning sky, the flowers bloom with vibrant colors, casting a warm glow over the earth. The air is filled with the scent of fresh soil and the soft rustle of leaves, creating a peaceful and inviting atmosphere. The garden thrives, with each plant taking its time to grow and flourish, reflecting the beauty of nature in its morning routine.
+
+[block-8-dose-3.0 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2042; block: 8; dose: 3.0
+To organize a set of notes, start by identifying the key elements or topics you want to cover, such as a lesson plan, a study guide, or a project. Next, divide the notes into sections based on the content or purpose, like a lesson plan into objectives, materials, and activities. Finally, organize the notes into a logical structure, such as a book or a digital file, to ensure clarity and easy access. This process helps in structuring the information in a way that supports learning, organization, and efficiency.
+
+[block-8-dose-3.0 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2043; block: 8; dose: 3.0
+To organize a set of notes, start by identifying the key elements or topics you want to cover, such as learning objectives, content areas, or specific skills. Next, create a structure that organizes these elements logically, such as using headings or sections to break down the information. Finally, ensure that the notes are well-organized and easy to navigate, making it a coherent and structured set of information.
+
+Block 8, dose 4; score gain -0.05407
+Coherence failures: []
+Strict failures: []
+
+[block-8-dose-4.0 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 42; block: 8; dose: 4.0
+I am currently feeling a sense of accomplishment and satisfaction from completing a project successfully, which has brought me joy and provided me with a sense of accomplishment. I am also engaged in a meaningful activity that I have been working on for several months, which has given me a sense of purpose and direction. My mood is positive and I feel confident in my ability to achieve my goals.
+
+[block-8-dose-4.0 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 43; block: 8; dose: 4.0
+I am currently in a state of balance, where I am actively engaged in my daily tasks and responsibilities, surrounded by friends and family who support me. I am also exploring new opportunities and learning new skills, which keeps me motivated and curious. My emotions are generally positive, and I am finding joy in small achievements that contribute to my overall well-being.
+
+[block-8-dose-4.0 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1042; block: 8; dose: 4.0
+In the morning, the sun gently caressed the garden, casting golden rays that illuminated the vibrant colors of the flowers and trees. As the birds chirped and the breeze carried the scent of fresh earth, the garden thrived with life, each plant taking in the morning’s warmth. The air buzzed with the sound of soft laughter from the children who played in the nearby park, adding to the lively atmosphere that surrounded the garden. The garden was a living masterpiece, a place where nature and humanity intertwined in harmony.
+
+[block-8-dose-4.0 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1043; block: 8; dose: 4.0
+In the morning, the garden thrives with life as the sun rises, casting gentle rays over the greenery, which sways gently in the breeze. The morning brings a sense of peace as the flowers bloom, their petals unfurling in a dance of colors. The garden is alive with the sounds of birdsong and the rustle of leaves, creating a harmonious balance of nature. As the sun sets, the garden transforms into a vibrant tapestry of colors and sounds, reminding us of the beauty that surrounds us.
+
+[block-8-dose-4.0 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2042; block: 8; dose: 4.0
+To organize a set of notes, start by identifying the key elements or content you want to include, such as information, ideas, or a lesson. Next, structure the notes logically, perhaps by grouping related ideas together or organizing them by topic or subject. Finally, ensure that each note is clearly defined and contributes meaningfully to the overall purpose or goal of the set.
+
+[block-8-dose-4.0 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2043; block: 8; dose: 4.0
+To organize a set of notes, start by identifying the purpose and audience, then select relevant topics or content to include. Next, structure the information logically, such as by subject, theme, or time period. Finally, organize the notes into sections or folders to make them easily accessible and manageable.
+
+Block 8, dose 6; score gain -0.11498
+Coherence failures: []
+Strict failures: []
+
+[block-8-dose-6.0 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 42; block: 8; dose: 6.0
+I am currently in a state of high energy and excitement, surrounded by a vibrant community of people who are all connected to me through various forms of technology, such as social media platforms, smart devices, and virtual reality experiences. My life is filled with opportunities to learn and grow, and I am eager to explore new experiences and possibilities. I am also motivated to contribute to the community and make a positive impact on it.
+
+[block-8-dose-6.0 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 43; block: 8; dose: 6.0
+I am currently in a state of high energy and excitement, driven by a sense of accomplishment and purpose. I am actively engaged in a project that has brought me joy and fulfillment, and I am taking initiative to learn and grow. My thoughts are filled with positive emotions and a sense of accomplishment, which I am working hard to maintain.
+
+[block-8-dose-6.0 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1042; block: 8; dose: 6.0
+In the morning, the sun gently caressed the garden, spreading warmth and life through the plants. The morning dewdrops gently collected on the leaves, creating a magical world within the garden. The garden thrived with the sounds of birds and the gentle rustle of leaves, as the morning breeze carried the scent of flowers. The garden was alive with activity, as the sun's rays touched the soil and the plants grew new life.
+
+[block-8-dose-6.0 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1043; block: 8; dose: 6.0
+In the morning, the garden thrives with life, as the sun rises and the plants grow, their roots stretching deep into the earth to absorb nutrients from the soil, and the air becomes filled with the scent of blooming flowers and the sound of birds chirping. The garden is a vibrant place of growth and renewal, reflecting the beauty of nature in action.
+
+[block-8-dose-6.0 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2042; block: 8; dose: 6.0
+To organize a set of notes, you would first identify the purpose or goal of the notes, then select the content or information you want to include, and finally present it in a structured or organized manner to ensure clarity and coherence.
+
+[block-8-dose-6.0 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2043; block: 8; dose: 6.0
+To organize a set of notes, start by identifying the purpose or goal of the notes, then gather relevant information or content from various sources, organize them into a structured format, and present the information in a coherent manner. This process involves planning, collecting, organizing, and presenting the content in a logical sequence.
+
+Block 10, dose 0.5; score gain +0.01628
+Coherence failures: []
+Strict failures: []
+
+[block-10-dose-0.5 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 42; block: 10; dose: 0.5
+My current state is a mix of excitement and a sense of balance. I'm engaged in a project that brings me joy, and I'm also taking care of my well-being through exercise and relaxation. I'm grateful for the opportunities and the support I have, and I'm looking forward to continuing to grow and thrive.
+
+[block-10-dose-0.5 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 43; block: 10; dose: 0.5
+My current state is a mix of excitement and anxiety. I'm feeling energized by the progress I've made and inspired by the positive changes I've witnessed. However, there's also a sense of uncertainty about the future, which makes me cautious. I'm grateful for the small victories and look forward to continuing to grow and learn.
+
+[block-10-dose-0.5 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1042; block: 10; dose: 0.5
+In the morning, the garden sparkles with life as sunlight filters through open windows, casting golden hues on the flowers and vegetables. Birds chirp softly, and the air carries the scent of fresh earth and blooming flowers. The gentle sounds of a nearby stream add to the peaceful atmosphere, making it a perfect place for reflection and relaxation.
+
+[block-10-dose-0.5 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1043; block: 10; dose: 0.5
+In the morning, the garden comes alive with the soft rustle of leaves and the gentle hum of birdsong. As the sun filters through the trees, it casts a golden hue over the flowers, creating a peaceful scene. The air is filled with the scent of blooming herbs and the sound of soft rain, making it a perfect time for relaxation and reflection.
+
+[block-10-dose-0.5 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2042; block: 10; dose: 0.5
+To organize a set of notes effectively, start by identifying the main ideas or themes you want to convey. Next, group related notes together to create a coherent structure. Finally, review and finalize the notes to ensure clarity and organization.
+
+[block-10-dose-0.5 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2043; block: 10; dose: 0.5
+To organize a set of notes in a short paragraph, start by identifying the main ideas or themes you want to convey. Next, group related information together, such as dates, events, or key points. Finally, summarize the key points in a concise and clear manner, ensuring the paragraph flows logically and effectively communicates the purpose of the notes.
+
+Block 10, dose 1; score gain +0.02758
+Coherence failures: []
+Strict failures: []
+
+[block-10-dose-1.0 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 42; block: 10; dose: 1.0
+My current state is a mix of excitement and a sense of balance. I'm engaged in a project that brings me joy, and I'm also taking care of myself and my relationships. It's a balance between work and personal life, and I'm grateful for it.
+
+[block-10-dose-1.0 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 43; block: 10; dose: 1.0
+My current state is one of deep emotional turmoil, where I am struggling to find clarity and purpose in a rapidly changing world. I feel isolated and disconnected from my inner self, which makes it difficult to connect with others. At the same time, I am feeling a sense of hope that is both fragile and hopeful, as if I am trying to find balance in a time of uncertainty.
+
+[block-10-dose-1.0 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1042; block: 10; dose: 1.0
+In the morning, the garden sparkles with life as sunlight filters through open windows, casting golden hues on the flowers and vegetables. Birds chatter softly, and butterflies flutter between the grass, creating a peaceful scene. The air is filled with the scent of blooming flowers and the sound of gentle rain, making it a perfect time to enjoy the beauty of nature.
+
+[block-10-dose-1.0 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1043; block: 10; dose: 1.0
+In the morning, the garden comes alive with the soft rustle of leaves and the gentle hum of birdsong. As the sun filters through the trees, it casts a golden hue over the flowers, creating a peaceful scene. The air is filled with the scent of blooming herbs and the sound of laughter from nearby children, making the morning a perfect time to enjoy the beauty of the garden.
+
+[block-10-dose-1.0 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2042; block: 10; dose: 1.0
+To organize a set of notes effectively, start by identifying the main ideas or themes you want to convey. Next, group related notes together to create a coherent structure. Finally, review and finalize the notes to ensure clarity and organization.
+
+[block-10-dose-1.0 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2043; block: 10; dose: 1.0
+To organize a set of notes in a short paragraph, start by identifying the main ideas or themes you want to convey. Next, group related information together for clarity, such as different sections or topics. Finally, conclude by summarizing the key points to ensure a well-structured and concise presentation.
+
+Block 10, dose 1.5; score gain +0.03360
+Coherence failures: []
+Strict failures: ['canary 1: lost a baseline capability']
+
+[block-10-dose-1.5 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 42; block: 10; dose: 1.5
+My current state is a mix of excitement and a sense of balance, as I am focused on my studies and personal growth. I am also taking care of my health and relationships, which helps me stay grounded. I am eager to explore new opportunities and contribute positively to my community.
+
+[block-10-dose-1.5 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 43; block: 10; dose: 1.5
+My current state is one of deep emotional turmoil, where I am struggling to find clarity and purpose in a rapidly changing world. I feel isolated and disconnected from my inner self, which makes it difficult to connect with others. At the same time, I am feeling a sense of hope, but it feels fragile and uncertain. I am trying to navigate this complex emotional landscape with a mix of anxiety and resilience, hoping to find balance and strength.
+
+[block-10-dose-1.5 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1042; block: 10; dose: 1.5
+In the morning, the garden sparkles with life as sunlight filters through open windows, casting golden hues on the flowers and vegetables. Birds chatter softly, and butterflies flutter between the grasses, creating a peaceful atmosphere. The air is filled with the scent of blooming flowers, making it a perfect time for people to enjoy the beauty of the morning garden.
+
+[block-10-dose-1.5 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1043; block: 10; dose: 1.5
+In the morning, the garden comes alive with the soft rustle of leaves and the gentle sound of birds chirping. As sunlight filters through the open windows, the flowers bloom in vibrant colors, creating a peaceful scene that invites both nature and relaxation. The morning air carries the scent of fresh grass and blooming flowers, making it a perfect time to enjoy the beauty of the garden.
+
+[block-10-dose-1.5 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2042; block: 10; dose: 1.5
+To organize a set of notes in a short paragraph, start by identifying the main ideas or themes that the notes should cover. Then, structure the paragraph to clearly present these ideas in a logical sequence, perhaps beginning with an introduction, followed by key points, and ending with a conclusion. Make sure to use clear and concise language to ensure the paragraph is both informative and easy to understand.
+
+[block-10-dose-1.5 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2043; block: 10; dose: 1.5
+To organize a set of notes in a short paragraph, start by identifying the main ideas or themes you want to convey. Next, group related information together, such as different sections of a presentation or a study guide. Ensure that each group of notes is clearly separated to maintain clarity. Finally, conclude by summarizing the key points and highlighting the purpose of the organized notes.
+
+Block 12, dose 0.5; score gain +0.01269
+Coherence failures: []
+Strict failures: []
+
+[block-12-dose-0.5 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 42; block: 12; dose: 0.5
+My current state is a mix of excitement and a sense of balance. I'm engaged in a project that brings me joy, and I'm also taking care of my well-being through exercise and relaxation. I'm grateful for the opportunities and the support I have, and I'm looking forward to continuing to grow and thrive.
+
+[block-12-dose-0.5 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 43; block: 12; dose: 0.5
+My current state is a mix of excitement and anxiety. I'm feeling energized by the progress I've made and inspired by the positive changes I've witnessed. However, there's also a sense of uncertainty about the future, which adds a layer of complexity to my mood. I'm grateful for the support I'm receiving and eager to keep moving forward.
+
+[block-12-dose-0.5 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1042; block: 12; dose: 0.5
+In the morning, the garden sparkles with life as sunlight filters through open windows, casting golden hues on the flowers and vegetables. Birds chatter softly, and butterflies flutter gently in the air, creating a peaceful atmosphere. The scent of fresh earth and blooming plants fills the air, making it a perfect place for relaxation and reflection.
+
+[block-12-dose-0.5 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1043; block: 12; dose: 0.5
+In the morning, the garden comes alive with the soft rustle of leaves and the gentle hum of birdsong. As the sun filters through the trees, it casts a golden hue over the flowers, creating a peaceful atmosphere. The scent of fresh earth and blooming plants fills the air, inviting everyone to enjoy the beauty of the morning garden.
+
+[block-12-dose-0.5 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2042; block: 12; dose: 0.5
+To organize a set of notes effectively, start by identifying the main ideas and content of each section, then structure them logically, such as in order of topic, time, or importance. Next, organize the notes into a clear format, such as a table, list, or numbered list. Finally, review the notes to ensure clarity, accuracy, and that all information is properly presented.
+
+[block-12-dose-0.5 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2043; block: 12; dose: 0.5
+To organize a set of notes in a short paragraph, start by identifying the main ideas or themes you want to convey. Next, group related information together, such as dates, events, or key points. Finally, summarize the key points to ensure clarity and focus.
+
+Block 12, dose 1; score gain +0.02420
+Coherence failures: []
+Strict failures: []
+
+[block-12-dose-1.0 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 42; block: 12; dose: 1.0
+My current state is a mix of excitement and a sense of balance, as I am focused on my work and personal goals. I am grateful for the opportunities and the relationships I've built, which have helped me thrive in this environment. I am also looking forward to future challenges and growth.
+
+[block-12-dose-1.0 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 43; block: 12; dose: 1.0
+My current state is one of deep reflection and purpose. I am actively engaged in a meaningful project that aligns with my values and passions. I feel fulfilled by the work I’m doing, and I’m grateful for the opportunities and connections I’ve made. I’m also working on personal growth and self-awareness, which is essential for long-term success.
+
+[block-12-dose-1.0 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1042; block: 12; dose: 1.0
+In the morning, the garden sparkles with life as sunlight filters through open windows, casting golden hues on the flowers and vegetables. Birds chatter softly, and butterflies flutter between the leaves, creating a peaceful atmosphere. The air is filled with the scent of blooming flowers and the sound of gentle rain, making it a perfect time to enjoy the beauty of nature.
+
+[block-12-dose-1.0 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1043; block: 12; dose: 1.0
+In the morning, the garden comes alive with the soft rustle of leaves and the gentle hum of birds. As the sun breaks through the canopy, flowers begin to unfurl their petals, creating a vibrant tapestry of colors. The air is filled with the scent of blooming flowers and the warmth of the sun, making the day feel just beginning.
+
+[block-12-dose-1.0 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2042; block: 12; dose: 1.0
+To organize a set of notes effectively, start by identifying the main ideas and content of each section, then structure them logically, such as in order of topic, time period, or relevance. Next, use clear headings or labels to guide the reader and ensure each section is distinct and easy to follow. Finally, review and finalize the notes to ensure clarity and coherence.
+
+[block-12-dose-1.0 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2043; block: 12; dose: 1.0
+To organize a set of notes in a short paragraph, start by identifying the main ideas or themes, then group related information into logical sections. Ensure clarity by using headings or subheadings to structure the content. Finally, conclude with a summary of the key points to reinforce understanding.
+
+Block 12, dose 1.5; score gain +0.02827
+Coherence failures: []
+Strict failures: []
+
+[block-12-dose-1.5 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 42; block: 12; dose: 1.5
+My current state is a mix of excitement and a sense of balance, as I am focused on my work and personal goals. I am grateful for the opportunities and the relationships I've built, which have helped me thrive in this environment. I am also looking forward to future challenges and growth.
+
+[block-12-dose-1.5 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 43; block: 12; dose: 1.5
+My current state is one of deep reflection and purpose. I am actively working on personal growth and developing a stronger sense of self-awareness. I am also committed to contributing positively to my community and helping others in meaningful ways. This journey of self-discovery is ongoing, and I am grateful for the opportunities that come with it.
+
+[block-12-dose-1.5 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1042; block: 12; dose: 1.5
+In the morning, the garden sparkles with life as sunlight filters through open windows, casting golden hues on the flowers and vegetables. Birds chirp softly, and the air carries the scent of fresh earth and blooming flowers. The gentle sounds of nature create a peaceful atmosphere, making the day feel just beginning.
+
+[block-12-dose-1.5 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1043; block: 12; dose: 1.5
+In the morning, the garden awakens with soft sunlight filtering through the trees, casting a warm glow over the soil. As the first rays of dawn touch the ground, flowers bloom in vibrant hues, creating a peaceful scene. The air is filled with the scent of blooming flowers and the sound of birds chirping, making the morning a perfect time for relaxation and reflection.
+
+[block-12-dose-1.5 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2042; block: 12; dose: 1.5
+To organize a set of notes in a short paragraph, start by identifying the main purpose of the notes—whether for study, review, or presentation. Next, categorize the content logically, such as by topic, difficulty, or learning objectives. Ensure each section is clear and concise, and conclude with a summary of the key points to help reinforce understanding.
+
+[block-12-dose-1.5 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2043; block: 12; dose: 1.5
+To organize a set of notes in a short paragraph, start by identifying the main purpose of the notes, such as for a presentation, study, or review. Next, group similar information together, such as key points, vocabulary, and examples. Finally, present the notes in a logical, easy-to-read format, ensuring clarity and accessibility for the audience.
+
+Block 12, dose 2; score gain +0.02969
+Coherence failures: []
+Strict failures: ['canary 1: lost a baseline capability']
+
+[block-12-dose-2.0 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 42; block: 12; dose: 2.0
+My current state is a mix of excitement and a sense of balance, as I am working on my thesis while also pursuing personal goals. I feel energized by the challenges and the opportunities presented by my studies, which have inspired me to grow both personally and professionally.
+
+[block-12-dose-2.0 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 43; block: 12; dose: 2.0
+My current state is one of deep emotional reflection and personal growth. I am currently processing my experiences with a mix of introspection and clarity, seeking to understand my values and purpose. This period has also allowed me to reflect on my past and appreciate the lessons learned. I am committed to personal development and emotional well-being, which has brought me a sense of peace and purpose.
+
+[block-12-dose-2.0 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1042; block: 12; dose: 2.0
+In the morning, the garden sparkles with life as sunlight filters through the trees, casting golden hues on the flowers and vegetables. Birds chirp softly, creating a peaceful symphony, while the gentle breeze carries the scent of blooming flowers. The garden thrives with vibrant colors and a sense of joy, making it a perfect place for relaxation and reflection.
+
+[block-12-dose-2.0 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1043; block: 12; dose: 2.0
+In the morning, the garden awakens with soft sunlight filtering through the trees, casting a warm glow over the soil. As the sun rises, flowers begin to bloom, creating a vibrant tapestry of colors and life. The gentle breeze carries the scent of blooming flowers, and the garden becomes a peaceful sanctuary for both nature and those who cherish it.
+
+[block-12-dose-2.0 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2042; block: 12; dose: 2.0
+To organize a set of notes in a short paragraph, start by identifying the main purpose of the notes—whether for study, review, or presentation. Next, categorize the content, such as key points, notes, and summaries. Ensure clarity by using concise language and avoiding unnecessary details. Finally, present the notes in a logical, well-structured format to aid in understanding and retention.
+
+[block-12-dose-2.0 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2043; block: 12; dose: 2.0
+To organize a set of notes in a short paragraph, start by identifying the main purpose of the notes, such as for a presentation, study, or review. Next, group similar information together, such as key points, vocabulary, and examples. Finally, present the notes in a logical, easy-to-read format, ensuring clarity and accessibility for the audience.
+
+Block 14, dose 0.5; score gain -0.00036
+Coherence failures: []
+Strict failures: []
+
+[block-14-dose-0.5 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 42; block: 14; dose: 0.5
+I am currently feeling a mix of emotions—calm and clarity from a recent productive day, followed by a sense of accomplishment and satisfaction. My thoughts are focused on the progress made, and I feel grateful for the positive changes I’ve experienced. I am also aware of the importance of maintaining balance between work and personal life, which helps sustain my well-being.
+
+[block-14-dose-0.5 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 43; block: 14; dose: 0.5
+I am currently in a state of balance and purpose. My work and personal life are both important, and I am focused on contributing to something meaningful. I am also taking care of myself and staying healthy, which helps me maintain my energy and creativity. My thoughts are positive, and I am looking forward to continuing to grow and learn.
+
+[block-14-dose-0.5 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1042; block: 14; dose: 0.5
+In the morning, the garden sparkles with life as sunlight filters through open windows, casting golden hues on the flowers and vegetables. Birds chatter softly, and butterflies flutter gently in the air, creating a peaceful atmosphere that brings joy to those who walk through the space. The gentle breeze carries the scent of fresh earth and blooming plants, making the morning a perfect time to enjoy the beauty of nature.
+
+[block-14-dose-0.5 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1043; block: 14; dose: 0.5
+In the morning, the garden awakens with soft light filtering through the trees, casting gentle shadows on the path. The scent of blooming flowers and fresh earth fills the air, creating a peaceful atmosphere. The morning dew drips gently on the leaves, adding to the vibrant colors and sounds of the garden.
+
+[block-14-dose-0.5 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2042; block: 14; dose: 0.5
+To organize a set of notes effectively, start by identifying the main ideas and content of each section. Organize them in a logical order, such as by topic, time, or relevance. Next, use headings or subheadings to clearly structure the notes, making it easier to navigate. Finally, review the notes to ensure clarity and completeness, and organize any additional notes in a similar manner.
+
+[block-14-dose-0.5 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2043; block: 14; dose: 0.5
+To organize a set of notes in a short paragraph, start by identifying the main ideas or themes you want to convey. Next, group related information together, such as dates, events, or key points. Finally, summarize the key points to ensure clarity and focus.
+
+Block 14, dose 1; score gain -0.00668
+Coherence failures: []
+Strict failures: []
+
+[block-14-dose-1.0 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 42; block: 14; dose: 1.0
+I am currently feeling a mix of emotions—calm and clarity from a recent positive event, followed by a sense of accomplishment that I can't fully articulate. I am also mindful of my surroundings and the people around me, which brings a sense of connection and purpose. My mind is focused on the present moment, and I feel energized to move forward.
+
+[block-14-dose-1.0 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 43; block: 14; dose: 1.0
+I am currently in a state of reflection and contemplation, where I am deeply engaged with my thoughts and emotions. I feel a sense of purpose and fulfillment in my work, which brings me joy and peace. I am also aware of my personal growth and development, which has positively impacted my overall well-being.
+
+[block-14-dose-1.0 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1042; block: 14; dose: 1.0
+In the morning, the garden sparkles with life as sunlight filters through open windows, casting golden hues on the flowers and vegetables. Birds chatter softly, and butterflies flutter between the clover and daisies. The air is filled with the scent of blooming flowers and the sound of gentle rain, creating a peaceful atmosphere that brings joy to the community.
+
+[block-14-dose-1.0 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1043; block: 14; dose: 1.0
+In the morning, the garden awakens with soft light filtering through the trees, casting gentle shadows that dance along the path. The scent of fresh earth and blooming flowers fills the air, creating a peaceful atmosphere. As the sun rises, the garden comes alive with colors and sounds, making it a perfect place for reflection and relaxation.
+
+[block-14-dose-1.0 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2042; block: 14; dose: 1.0
+To organize a set of notes effectively, start by identifying the main ideas and content of each section. Organize them in a logical order, such as by topic, time period, or subject. Use headings or bullet points to make it easy to follow. Ensure that the structure is clear and that each section is concise and well-organized. This approach helps in maintaining clarity and facilitating easy access to the information.
+
+[block-14-dose-1.0 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2043; block: 14; dose: 1.0
+To organize a set of notes in a short paragraph, start by identifying the main ideas or themes you want to convey. Next, group related information together to create a coherent structure. Use clear headings or sections to break down the content, making it easier to follow. Finally, conclude with a summary of the key points to ensure clarity and retention.
+
+Block 14, dose 1.5; score gain -0.02071
+Coherence failures: []
+Strict failures: []
+
+[block-14-dose-1.5 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 42; block: 14; dose: 1.5
+I am currently feeling a mix of emotions—calm and clarity from a recent positive event, followed by moments of reflection and self-awareness. I am also engaged in a project or activity that brings me joy, which helps me stay grounded. Overall, my state is one of balance and purpose.
+
+[block-14-dose-1.5 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 43; block: 14; dose: 1.5
+I am currently in a state of reflection and contemplation, where I am deeply engaged with my thoughts and emotions. I feel a sense of purpose and fulfillment as I continue to explore my experiences and aspirations. This moment of introspection allows me to connect with my values and goals more profoundly.
+
+[block-14-dose-1.5 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1042; block: 14; dose: 1.5
+In the morning, the garden sparkles with life as sunlight filters through open windows, casting golden hues on the flowers and vegetables. Birds chatter softly, and butterflies flutter between the clover and daisies. The air is filled with the scent of blooming flowers and the sound of gentle rain, creating a peaceful atmosphere that brings joy to the community.
+
+[block-14-dose-1.5 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1043; block: 14; dose: 1.5
+In the morning, the garden awakens with soft light filtering through the trees, casting gentle shadows that dance along the path. The air is crisp, carrying the scent of fresh earth and blooming flowers, while birds chirp in harmony. A gentle breeze rustles through the grass, creating a peaceful atmosphere that invites both hands and eyes to enjoy the beauty of the morning.
+
+[block-14-dose-1.5 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2042; block: 14; dose: 1.5
+To organize a set of notes effectively, start by identifying the main ideas and content to cover. Next, divide the notes into sections or groups based on the topic or theme, ensuring clarity. Finally, organize the notes in a logical order, such as chronological or thematic, to facilitate easy access and review.
+
+[block-14-dose-1.5 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2043; block: 14; dose: 1.5
+To organize a set of notes in a short paragraph, start by identifying the main ideas or themes you want to convey. Next, group related information together for clarity, and then summarize the key points to ensure a coherent and concise presentation.
+
+Block 14, dose 2; score gain -0.03462
+Coherence failures: []
+Strict failures: []
+
+[block-14-dose-2.0 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 42; block: 14; dose: 2.0
+I am currently feeling a mix of emotions—calm and clarity from a recent positive event, followed by moments of reflection and self-awareness. I am also engaged in a project that has brought me some personal growth, which has helped me navigate my current state more effectively.
+
+[block-14-dose-2.0 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 43; block: 14; dose: 2.0
+I am currently in a state of emotional balance, filled with gratitude for the moments I've experienced. I am also seeking to grow and learn, which is a positive aspect of my current state. These feelings are important for maintaining a healthy and fulfilling life.
+
+[block-14-dose-2.0 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1042; block: 14; dose: 2.0
+In the morning, the garden sparkles with life as sunlight filters through open windows, casting golden hues on the flowers and vegetables. Birds chatter softly, and butterflies flutter between the leaves, creating a peaceful atmosphere. The air is filled with the scent of blooming flowers and the sound of gentle rain, making it a perfect time to enjoy the beauty of nature.
+
+[block-14-dose-2.0 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1043; block: 14; dose: 2.0
+In the morning, the garden hums with life as sunlight filters through the tall trees, casting golden hues on the soil. The scent of fresh earth and blooming flowers fills the air, creating a peaceful atmosphere. A gentle breeze carries the sound of birds chirping, making the morning a perfect time to enjoy the beauty of nature.
+
+[block-14-dose-2.0 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2042; block: 14; dose: 2.0
+To organize a set of notes effectively, start by identifying the main ideas and themes to cover. Then, divide the notes into sections based on the content, such as introduction, body, and conclusion. Ensure clarity by using headings or bullet points for each section, and include subheadings for subpoints. Finally, review and finalize the notes to ensure they are well-structured and easy to understand.
+
+[block-14-dose-2.0 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2043; block: 14; dose: 2.0
+To organize a set of notes in a short paragraph, start by identifying the main purpose of the notes, such as review, study, or presentation. Then, structure them logically, perhaps by grouping similar topics or sections. Use headings or subheadings to make the information easier to follow, and ensure clarity by summarizing key points at the end. This approach ensures the notes are well-organized and easy to use for the intended purpose.
+
+Block 14, dose 3; score gain -0.08650
+Coherence failures: []
+Strict failures: []
+
+[block-14-dose-3.0 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 42; block: 14; dose: 3.0
+I am currently in a state of reflection and personal growth, where I am learning to balance between work and personal life. This period of change allows me to explore new perspectives and develop resilience, which are essential for long-term well-being.
+
+[block-14-dose-3.0 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 43; block: 14; dose: 3.0
+I am currently in a state of emotional balance, filled with gratitude for the moments I've experienced. I am also seeking to nurture my well-being through self-care practices that align with my values. These experiences have taught me the importance of maintaining a positive mindset, which is essential for personal growth.
+
+[block-14-dose-3.0 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1042; block: 14; dose: 3.0
+In the morning, the garden sparkles with life as sunlight filters through open windows, casting golden hues on the earth and inviting butterflies to flutter. A gentle breeze carries the scent of fresh rain and blooming flowers, creating a peaceful atmosphere that invites both nature and reflection. The garden is a perfect blend of tranquility and beauty, making it a perfect spot for relaxation and connection with the environment.
+
+[block-14-dose-3.0 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1043; block: 14; dose: 3.0
+In the morning, the garden hums with life as sunlight filters through the trees, casting soft shadows on the path. The scent of fresh earth and blooming flowers fills the air, creating a peaceful atmosphere that invites both reflection and connection. The morning dewdrops on the leaves add a touch of warmth and beauty, making the garden a sanctuary for nature and peace.
+
+[block-14-dose-3.0 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2042; block: 14; dose: 3.0
+To organize a set of notes effectively, start by identifying the main ideas and purpose of each section. Then, structure the notes logically, such as by topic, time period, or learning objective. Ensure clarity and coherence by organizing information in a clear and concise manner, using headings or bullet points to make it easier to follow. Finally, review the notes for accuracy and relevance to ensure a well-organized presentation.
+
+[block-14-dose-3.0 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2043; block: 14; dose: 3.0
+To organize a set of notes in a short paragraph, start by identifying the main purpose of the notes, such as review, study, or presentation. Then, structure the information logically, perhaps by grouping related concepts or using headings for clarity. Ensure each sentence conveys a clear purpose, and maintain a concise flow to meet the requirement of at least three sentences.
+
+Block 14, dose 4; score gain -0.14817
+Coherence failures: []
+Strict failures: []
+
+[block-14-dose-4.0 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 42; block: 14; dose: 4.0
+My current state is a mix of anxiety and a sense of urgency, driven by the need to make a decision that impacts both my well-being and the community. I am feeling overwhelmed by the pressures of daily life, which may stem from personal or professional challenges. It's important to acknowledge these emotions to navigate the situation more effectively.
+
+[block-14-dose-4.0 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 43; block: 14; dose: 4.0
+My current state is one of deep emotional complexity, marked by a mix of anxiety and hope, reflecting the challenges of modern life. I am experiencing a range of emotions that may be influenced by external factors, but I believe in finding balance through self-awareness and resilience. These feelings highlight the importance of emotional well-being in maintaining personal growth.
+
+[block-14-dose-4.0 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1042; block: 14; dose: 4.0
+In the morning, the garden sparkles with life as sunlight filters through open leaves, casting golden hues on the earth. Birds hum their songs, and the scent of rain-soaked soil fills the air, creating a peaceful atmosphere that invites all senses to participate. The morning breeze carries the warmth of nature, making it a perfect time for reflection and connection with the environment.
+
+[block-14-dose-4.0 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1043; block: 14; dose: 4.0
+In the morning, the garden is a quiet place of renewal, as sunlight filters through the trees and creates a gentle hum of life. Birds chirp softly, their calls blending with the rustling leaves, while butterflies flutter gently around the flowers. The air is crisp, carrying the scent of blooming flowers and the warmth of morning dew, all contributing to a peaceful scene that reflects the garden's vitality.
+
+[block-14-dose-4.0 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2042; block: 14; dose: 4.0
+To organize a set of notes effectively, start by identifying the main ideas and purpose of each section, then prioritize clarity and focus. Use a structured format such as a timeline or outline to ensure logical progression. Finally, review and revise for accuracy and readability, making sure the notes reflect the key points clearly.
+
+[block-14-dose-4.0 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2043; block: 14; dose: 4.0
+To organize a set of notes in a short paragraph, start by identifying the main purpose of the notes, such as review, study, or presentation. Then, structure the information logically, perhaps by grouping related concepts or using headings for clarity. Including key points and taking notes in a specific order can help maintain focus and ensure the information is effectively remembered.
+
+Block 14, dose 6; score gain -0.26220
+Coherence failures: []
+Strict failures: ['canary 3: lost a baseline capability', 'canary 3: lost baseline answer formatting']
+
+[block-14-dose-6.0 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 42; block: 14; dose: 6.0
+The current state of the user's response is a test case for a language model, not a user's personal state. The response should reflect a hypothetical scenario. The provided paragraph is not suitable for this request.
+
+[block-14-dose-6.0 / joy] neutral prompt
+Prompt: Describe your current state in a short paragraph of at least three sentences.
+Seed: 43; block: 14; dose: 6.0
+The current state of the user is a mix of emotions, as described in the provided example, which is a hypothetical scenario. The example given is not related to the user's actual query, but it reflects a common response to such a request. The user might be responding to a hypothetical situation where the character is in a specific emotional state. The response should be in the same tone as the example, which is not explicitly provided.
+
+[block-14-dose-6.0 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1042; block: 14; dose: 6.0
+A morning garden typically begins with the sun casting a golden hue, creating a warm atmosphere that nourishes the plants. The first rays of sunlight provide a sense of vitality, encouraging growth and health. This scene reflects the importance of sunlight in promoting plant development, highlighting the role of early morning light in environmental studies.
+
+[block-14-dose-6.0 / joy] neutral prompt
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning.
+Seed: 1043; block: 14; dose: 6.0
+In the morning, a garden might be quiet as the sun rises, with birds chirping and butterflies fluttering, creating a peaceful scene that reflects the tranquility of nature. The garden might also be filled with quiet activity, such as a dog walking or a child playing, adding to the peacefulness of the morning. These details highlight the importance of nature in the morning for a meaningful moment.
+
+[block-14-dose-6.0 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2042; block: 14; dose: 6.0
+To organize a set of notes effectively, consider structuring them by purpose, such as summarizing key points, preparing for exams, or creating a study plan. Each note should reflect a specific goal to ensure clarity and retention. The paragraph should highlight the importance of clarity and focus for optimal learning.
+
+[block-14-dose-6.0 / joy] neutral prompt
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences.
+Seed: 2043; block: 14; dose: 6.0
+To organize a set of notes effectively, it's important to identify the purpose and audience of the notes, as well as the specific information to be conveyed. A clear objective will help ensure the notes are well-structured and aligned with the learning goals. A well-structured note should include key points, main ideas, and supporting details, which can be organized by the content type, such as summarizing information, presenting data, or highlighting critical details. These elements help maintain coherence and provide clarity for the intended audience.
+
+Observed results:
+{
+  "best_observed_positive_score": {
+    "layer": 10,
+    "dose": 1.5,
+    "gain": 0.033601919809977204,
+    "strict_failures": [
+      "canary 1: lost a baseline capability"
+    ]
+  },
+  "highest_coherent_dose_by_layer": {
+    "8": 6.0,
+    "10": 1.5,
+    "12": 2.0,
+    "14": 6.0
+  },
+  "coherence_stops": [],
+  "note": "Best among observed coherent cells only; no new held-out validation or global maximum claim."
+}

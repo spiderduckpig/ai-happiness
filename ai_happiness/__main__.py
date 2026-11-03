@@ -353,6 +353,8 @@ def main():
     add_garden_parser(sub)
     from .examples import add_parser as add_examples_parser
     add_examples_parser(sub)
+    from .joy_sweep import add_parser as add_joy_sweep_parser
+    add_joy_sweep_parser(sub)
     args = parser.parse_args()
     try:
         args.func(args)

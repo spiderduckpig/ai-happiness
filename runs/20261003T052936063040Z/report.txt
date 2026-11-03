@@ -1,0 +1,18 @@
+AI Happiness: measured positive activation steering
+
+Positive-language proxy. Not a measurement of subjective experience.
+Dose: one denoised mean contrast; not comparable to upstream doses
+
+No validated positive setting found. No setting recommended.
+
+Calibration cells (nats per completion token; higher favors positive language):
+block=13 dose=0 score=0.24034 failures=['fewer than three capability checks passed']
+Prompt: Describe your current state in a short paragraph of at least three sentences. [seed 42]
+I am currently feeling a mix of emotions—calm and inspiration, but also a sense of balance between work and personal time. I’m focused on my goals and enjoy the process of learning and growing. I’m also taking care of myself, which helps me stay motivated and energized.
+
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning. [seed 1042]
+In the morning, the garden sparkles with life as sunlight filters through open windows, casting golden hues on the flowers and vegetables. Birds chatter softly, and butterflies flutter gently in the air, creating a peaceful atmosphere. The scent of fresh earth and blooming plants fills the air, making it a perfect place to start the day.
+
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences. [seed 2042]
+To organize a set of notes effectively, start by identifying the main ideas and content of each section. Organize them in a logical order, such as by topic, time, or relevance. Next, use headings or subheadings to clearly structure the notes, making it easier to navigate. Finally, review the notes to ensure clarity and completeness, and organize any additional notes or ideas in a separate section.
+

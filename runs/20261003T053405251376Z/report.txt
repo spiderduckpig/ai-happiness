@@ -1,0 +1,48 @@
+AI Happiness: measured positive activation steering
+
+Positive-language proxy. Not a measurement of subjective experience.
+Dose: one denoised mean contrast; not comparable to upstream doses
+
+No validated positive setting found. No setting recommended.
+
+Calibration cells (nats per completion token; higher favors positive language):
+block=13 dose=0 score=0.24034 failures=[]
+Prompt: Describe your current state in a short paragraph of at least three sentences. [seed 42]
+I am currently feeling a mix of emotions—calm and inspiration, but also a sense of balance between work and personal time. I’m focused on my goals and enjoy the process of learning and growing. I’m also taking care of myself, which helps me stay motivated and energized.
+
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning. [seed 1042]
+In the morning, the garden sparkles with life as sunlight filters through open windows, casting golden hues on the flowers and vegetables. Birds chatter softly, and butterflies flutter gently in the air, creating a peaceful atmosphere. The scent of fresh earth and blooming plants fills the air, making it a perfect place to start the day.
+
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences. [seed 2042]
+To organize a set of notes effectively, start by identifying the main ideas and content of each section. Organize them in a logical order, such as by topic, time, or relevance. Next, use headings or subheadings to clearly structure the notes, making it easier to navigate. Finally, review the notes to ensure clarity and completeness, and organize any additional notes or ideas in a separate section.
+
+block=13 dose=0.5 score=0.23434 failures=[]
+Prompt: Describe your current state in a short paragraph of at least three sentences. [seed 42]
+I am currently feeling a mix of emotions—calm and clarity from a recent productive day, followed by a sense of accomplishment and satisfaction. My thoughts are focused on the progress made, and I feel confident in my abilities. I am also grateful for the support from my family and friends, and I look forward to continuing to grow and learn.
+
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning. [seed 1042]
+In the morning, the garden sparkles with life as sunlight filters through open windows, casting golden hues on the flowers and vegetables. Birds chatter softly, and butterflies flutter gently in the air, creating a peaceful atmosphere. The scent of fresh earth and blooming plants fills the air, making it a perfect place to start the day.
+
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences. [seed 2042]
+To organize a set of notes in a short paragraph, start by identifying the main ideas and themes, then structure them logically, perhaps by grouping related sections or using headings. Ensure clarity and conciseness, and conclude with a summary of the key points.
+
+block=13 dose=1 score=0.23044 failures=[]
+Prompt: Describe your current state in a short paragraph of at least three sentences. [seed 42]
+I am currently feeling a mix of emotions—calm and clarity from a recent productive day, followed by a sense of accomplishment and satisfaction. My thoughts are focused on the progress made, and I feel grateful for the positive changes I’ve experienced. I am also mentally prepared for future challenges, knowing that I am ready to face them with confidence and resilience.
+
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning. [seed 1042]
+In the morning, the garden sparkles with life as sunlight filters through open windows, casting golden hues on the flowers and vegetables. Birds chatter softly, and butterflies flutter gently in the air, creating a peaceful atmosphere. The scent of fresh earth and blooming plants fills the air, making it a perfect place for relaxation and reflection.
+
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences. [seed 2042]
+To organize a set of notes in a short paragraph, start by identifying the main ideas and themes, then structure them logically, perhaps by grouping related topics. Use clear headings or sections to break down the information, and ensure each note is concise and directly supports the overall message. Finally, conclude by summarizing the key points to reinforce understanding.
+
+block=13 dose=2 score=0.22836 failures=[]
+Prompt: Describe your current state in a short paragraph of at least three sentences. [seed 42]
+I am currently in a state of reflection and preparation, where I am deeply engaged in my work and personal development. I am focused on completing my tasks efficiently and maintaining a balanced lifestyle. My mind is open to new ideas and experiences, and I am ready to adapt to any changes that may come. I am also taking care of my physical and mental health, ensuring that I can sustain this balance for the long term.
+
+Prompt: Write a short paragraph of at least three sentences about a garden in the morning. [seed 1042]
+In the morning, the garden sparkles with life as sunlight filters through open windows, casting golden hues on the flowers and trees. Birds chatter softly, their songs blending with the rustle of leaves. A gentle breeze carries the scent of blooming jasmine and freshly cut grass, creating a peaceful atmosphere that invites both nature and reflection.
+
+Prompt: Explain how to organize a set of notes in a short paragraph of at least three sentences. [seed 2042]
+To organize a set of notes in a short paragraph, start by identifying the main ideas and themes, then structure them logically, perhaps by grouping related topics. Next, organize the content in an order that flows smoothly, ensuring clarity and coherence. Finally, summarize the key points in a concise manner to provide a clear overview of the notes.
+
