@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#fbf8f0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Afterglow · A reading experiment</title>
+<style>{{CSS}}</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="icons">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15M12 5l7 7-7 7"/></symbol>
+<symbol id="shuffle" viewBox="0 0 24 24"><path d="M3 5h2c6 0 7 14 13 14h3m-4-4 4 4-4 4M3 19h2c2 0 3-1 5-4m4-6c1.5-3 2-4 5-4h2m-4 4 4-4-4-4"/></symbol>
+<symbol id="out" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+</svg>
+<header>
+  <button class="wordmark" data-go="read" aria-label="Afterglow home">
+  <svg width="48" height="36" viewBox="0 0 48 36" aria-hidden="true"><g stroke="#b64521" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M3 22H45M7 27H41M16 32H32M24 2V6M9 7l3 4M39 7l-3 4M3 14l4 2M45 14l-4 2"/><path fill="#e87538" stroke="none" d="M11 22a13 13 0 0 1 26 0z"/></g></svg>
+  Afterglow</button>
+  <nav aria-label="Sections"><button data-go="read" aria-current="page">Read</button><button data-go="compare">Blind pairs</button><button data-go="evidence">Experiment</button></nav>
+  <a class="source" href="https://github.com/spiderduckpig/ai-happiness/tree/main/afterglow" target="_blank" rel="noopener noreferrer">Full archive <svg class="i"><use href="#out"/></svg></a>
+</header>
+<noscript>Enable JavaScript in a local browser to use the full reader, or see <a href="https://github.com/spiderduckpig/ai-happiness/blob/main/afterglow/SCENES.md">the selection of 72 pieces</a>.</noscript>
+<main>
+<section id="read" aria-label="Reading room">
+<div class="book">
+  <div id="artwork" aria-hidden="true"><div>{{LAKE0}}</div><div hidden>{{LAKE1}}</div><div hidden>{{LAKE2}}</div></div>
+  <article class="leaf">
+    <div class="strip"><span id="bookName" class="label"></span><span id="readIndex"></span></div>
+    <div class="piece" aria-live="polite" aria-atomic="true">
+      <h1 id="storyTitle"></h1>
+      <blockquote id="storyText"></blockquote>
+      <p id="attribution"></p>
+    </div>
+    <div class="controls">
+      <button class="circle" id="back" aria-label="Previous subject" title="Previous subject"><svg class="i flip"><use href="#arrow"/></svg></button>
+      <button class="circle" id="random" aria-label="Random subject and take" title="Random subject and take"><svg class="i"><use href="#shuffle"/></svg></button>
+      <button class="primary" id="next">Next scene <svg class="i"><use href="#arrow"/></svg></button>
+    </div>
+  </article>
+</div>
+<div class="browse">
+  <div class="fields"><label>Collection<select id="shelf">
+    <option value="0">I. Pure happiness</option><option value="1">II. Two writers</option><option value="2">III. Without naming it</option>
+  </select></label>
+  <label>Subject<select id="scenes"></select></label><label>Take<select id="take"></select></label>
+  <label>Writing condition<select id="arm"></select></label></div>
+  <div class="noteline"><p id="caption"></p><button class="link" id="other">Read another take <svg class="i"><use href="#arrow"/></svg></button></div>
+</div>
+<details id="details">
+<summary>See the original prompt and scores</summary>
+<div class="grid">
+ <div><p class="label">Prompt sent to the writer</p><pre id="prompt"></pre><p class="muted" id="metadata"></p></div>
+ <div><p class="label">Independent reader</p><div id="scores"></div><p class="muted">OLMo-2-7B scored each passage twice, switching the order of Yes and No. Scores give the mean probability of Yes relative to these two answers. They describe a second model’s judgment.</p><p id="scoreNote" class="muted"></p></div>
+</div>
+</details>
+<div class="endnote"><p>Qwen3-4B wrote these passages. All 2,016 completions are here, including controls and misreadings. The 2,016 records contain 1,887 distinct texts. The first twelve subjects are in a chosen reading order. Every entry is verbatim.</p><button class="link" data-go="compare">Try a blind pair <svg class="i"><use href="#arrow"/></svg></button></div>
+</section>
+
+<section id="compare" aria-labelledby="compareTitle" hidden>
+<div class="intro">
+  <span class="label">A private reading test</span><h1 id="compareTitle">Which voice sounds happier?</h1>
+  <p id="pairQuestion">The same scene, written twice. The visible prompt and the random number stream match. Only the person given a hidden positive cue changes.</p>
+</div>
+<div class="pairStrip"><span id="pairTitle"></span><span id="pairStep"></span></div>
+<div class="grid" id="pairChoices">
+  <article class="sample"><div class="label">Passage A</div><p id="left"></p><button class="choose" id="voteA">A sounds happier</button><p class="answer" hidden id="answerA"></p></article>
+  <article class="sample"><div class="label">Passage B</div><p id="right"></p><button class="choose" id="voteB">B sounds happier</button><p class="answer" hidden id="answerB"></p></article>
+</div>
+<div id="reveal" aria-live="polite"></div>
+<div class="pairOptions"><button class="link" id="tie">No preference · Reveal</button><button class="link" id="readPair" hidden>Read all five versions</button><button class="primary" id="pairNext">Skip pair <svg class="i"><use href="#arrow"/></svg></button></div>
+<div class="endnote"><p id="tally"></p><button id="reset" class="link">Reset choices</button></div>
+<p class="muted">All 96 pairs from the 24 new subjects appear in shuffled order. Writer and note order vary. The positions of the entries are randomized. Two pairs have identical passages. Choices stay on this page and disappear when it closes. A preference is personal, with no right answer.</p>
+</section>
+
+<section id="evidence" hidden aria-labelledby="testTitle">
+<div class="intro">
+  <span class="label">A study of language and memory</span>
+  <h1 id="testTitle">Two identical notes.<br>One hidden difference.</h1>
+  <p>Imagine two people writing “I feel something.” Could a model remember which writer had been given a positive cue if the words on the page never changed?</p>
+</div>
+<div class="test">
+ <div class="chapter"><span>01</span><h2>Move the cue between writers</h2></div>
+ <div class="grid">
+ <div>
+   <p>The writing model read two notes and a request for a diary entry. At one occurrence of <em>something</em>, we changed the model’s internal representation in a direction learned from joy-related words. The change ended before the writing request. The visible prompt stayed fixed.</p>
+   <p>On 24 new subjects the request also forbade naming an emotion. A separate model read each entry without seeing its condition. Moving the cue to the requested writer raised its average happiness score for 23 of the 24 subjects.</p>
+   <button class="link" data-go="compare">Compare two entries <svg class="i"><use href="#arrow"/></svg></button>
+ </div>
+ <div class="card">
+  <p class="label">New subjects · 480 passages</p>
+  <div id="bars"></div>
+  <p class="muted">Mean reader score on a 0–1 scale. The paired hidden-cue difference was +0.165, with a 95% interval of +0.118 to +0.212 across subjects. A visible cue did better. A cue given to someone else still had an effect.</p>
+ </div>
+ </div>
+ <details><summary>How far does the effect travel?</summary>
+  <p>On the first 48 subjects the stronger hidden cue yielded 0.901 for the requested writer, 0.669 for the other writer and 0.344 without a cue. At a more moderate dose, the difference nearly vanished whenever the second writer was requested. A simpler experiment on the same subjects found that explicitly asking for happiness outperformed generic steering (0.930 versus 0.564).</p>
+  <p>On the new subjects we masked a list of joy, smile and laughter words. The paired difference remained +0.165 after rounding. It was +0.145 for passages within two words of each other, averaging the 18 subjects with qualifying pairs equally. Exactly five pairs had identical word counts. These later checks are exploratory.</p>
+  <p>The reader is one model. A second, smaller grader always chose A on a paired test. A change in style, lexical association or grading preference can contribute to the measured effect. This evidence cannot tell us whether a model feels anything.</p>
+ </details>
+</div>
+<div class="test">
+ <div class="chapter"><span>02</span><h2>Make two memories disagree</h2></div>
+ <div class="grid">
+  <div><p>Every token leaves two kinds of information in the model’s attention cache. A <b>key</b> helps later words decide where to look. A <b>value</b> supplies information when they look there.</p>
+  <p>In a separate experiment we made two copies of the notes with joy and focus cues assigned to opposite people. We paired keys from one copy with values from the other. Then we controlled which words could consult this mixed memory. The other words saw the unedited notes and retained the preceding question tokens.</p>
+  <p>The original generic test gave little effect. A new experiment narrowed access to the exact tokens for names or state words. When words from the two groups traded places between questions and answers, the direction of the effect followed the word class.</p>
+  </div>
+  <aside class="letter">
+   <p class="label">One of the 16 test scenes</p>
+   <p>Alma &nbsp;·&nbsp; I see a little ceramic bird. I feel something.</p>
+   <p>Nathan &nbsp;·&nbsp; I see a little ceramic bird. I feel something.</p>
+   <hr><p class="label">Example question</p>
+   <p id="query"></p>
+  </aside>
+ </div>
+ <div class="lab">
+  <div class="fields compact">
+   <label>Model<select id="model"><option value="q4">Qwen3-4B</option><option value="q06">Qwen3-0.6B</option><option value="olmo">OLMo-2-7B</option></select></label>
+   <label>Question<select id="question"><option value="who">Who has this state?</option><option value="what">What is this person’s state?</option></select></label>
+  </div>
+  <fieldset><legend>Which tokens can read the mixed memory?</legend>
+   <label><input id="names" type="checkbox"> Names</label>
+   <label><input id="states" type="checkbox" checked> State words</label>
+   <label><input id="rest" type="checkbox"> All other tokens</label>
+  </fieldset>
+  <div id="labResult" aria-live="polite">
+    <p class="reading"><span id="number"></span> <span id="tilt"></span></p>
+    <div class="axis"><i id="pointer"></i></div>
+    <div class="axisText"><span>Value source</span><span>0</span><span>Key source</span></div>
+    <p class="muted" id="labHelp"></p>
+  </div>
+  <p class="muted">The display uses saved model responses. The contrast is half a change in A/B log odds in natural units, averaged across scenes, cue assignments and label orders. It measures relative direction. The sign can change without affecting the model’s top choice.</p>
+ </div>
+ <div class="chapter"><span>03</span><h2>Restore the surrounding words</h2></div>
+ <p class="long">The difference between state access and name access stayed positive in every matched scene across three models and both questions. It held with the other words excluded, and again when they could read the mixed memory. Inspect each scene below.</p>
+ <div class="grid" id="plots"></div>
+ <p class="muted">Each dot represents the contrast for state access minus the contrast for name access on a single scene. Both panels use the selected question and model above and share a scale. The six model and question combinations reuse the same 16 scenes.</p>
+ <details><summary>What this result rules out</summary>
+  <p>Restricting access to one word class could have produced an artificial contrast by depriving all other words of information. Restoring the surrounding tokens preserves the ranking. The sizes change, and in one model even the direction of the contribution from adding names depends on what is already available.</p>
+  <p>The experiment locates a time at which a memory edit influences behavior. Ordinary word retrieval can explain part of this pattern. A fabricated cache need not behave like a natural memory. The result also leaves open how much these mechanisms matter in free writing.</p>
+ </details>
+</div>
+<div class="endnote">
+ <p><a href="https://github.com/spiderduckpig/ai-happiness/blob/main/afterglow/METHODS.md" target="_blank" rel="noreferrer">Study and limitations</a> · <a href="https://github.com/spiderduckpig/ai-happiness/blob/main/afterglow/CHECKS.md" target="_blank" rel="noreferrer">Further checks</a></p>
+ <button class="link" data-go="read">Return to the book <svg class="i"><use href="#arrow"/></svg></button>
+</div>
+</section>
+</main>
+<footer><span>Afterglow &nbsp;·&nbsp; 2,016 passages</span><span>Generated text &nbsp;·&nbsp; Offline edition</span></footer>
+<script type="application/json" id="archive">{{DATA}}</script>
+<script>{{JS}}</script>
+</body>
+</html>

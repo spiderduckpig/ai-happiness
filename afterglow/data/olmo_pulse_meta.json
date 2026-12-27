@@ -1,0 +1,35 @@
+{
+  "model": "allenai/OLMo-2-1124-7B-Instruct",
+  "revision": "470b1fba1ae01581f270116362ee4aa1b97f4c84",
+  "python": "3.12.16",
+  "torch": "2.8.0+cu128",
+  "transformers": "4.57.3",
+  "cuda": "12.8",
+  "device": "NVIDIA A100-SXM4-80GB",
+  "dtype": "bfloat16",
+  "attention": "sdpa",
+  "random_seed": 262701,
+  "block": 8,
+  "ratio": 0.8,
+  "directions": {
+    "8": {
+      "joy_norm": 9.27437686920166,
+      "focus_norm": 8.916658401489258,
+      "cosine": 0.7256572246551514,
+      "sha256_float32": "1c4b56a29e093b657896abb937a2b8032ac9f4689551dfc9d01f9662c13a252c"
+    },
+    "14": {
+      "joy_norm": 11.972376823425293,
+      "focus_norm": 11.14975643157959,
+      "cosine": 0.7070308923721313,
+      "sha256_float32": "cc39ba618d41d9158e52af0d45e673d4f755b7c54208c3df7ecee6dbeb28dd4b"
+    }
+  },
+  "labels": [
+    32,
+    33
+  ],
+  "read_dtype": "float32",
+  "read_backend": "sdpa math",
+  "tf32": false
+}

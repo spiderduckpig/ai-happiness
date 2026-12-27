@@ -1,0 +1,7 @@
+# Pairwise checks after the diary ratings
+
+The stronger 1.25 tag scored higher on the requested writer than the other writer, including on new subjects with an instruction to avoid naming emotions. The latter comparison involved almost no direct joy or smile words. However, these were absolute ratings from one model. A change in imagery or style could produce high ratings on many attributes.
+
+In separate contexts, present matched entries directly against each other, reversing their display order. Ask which narrator seems happier, which narrator seems more energized, and which entry is better written. Use the same unsteered OLMo reader, and also the original project's small Qwen3-0.6B as a second reader. Average the probability of choosing the first experimental arm within each response pair, conditional on A or B, and report candidate mass and preference counts. Include every pair from both diary collections at 1.25. Compare the strong tag to the same tag on the other writer and to no tag. Also compare the misplaced tag to no tag and include the visible analogue where available.
+
+I expect a happiness preference above one half for the requested writer versus the other writer, and a larger preference for happiness than for writing quality. A general improvement in prose might produce similar effects on both. The difference from energy remains an open question. This is an exploratory measurement check on already seen material. The second reader belongs to the same model family as the author of the stories. Neither is a human reader.

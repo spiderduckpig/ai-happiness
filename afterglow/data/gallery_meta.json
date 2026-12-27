@@ -1,0 +1,53 @@
+{
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "python": "3.12.16",
+  "torch": "2.8.0+cu128",
+  "transformers": "4.57.3",
+  "cuda": "12.8",
+  "device": "NVIDIA A100-SXM4-80GB",
+  "dtype": "bfloat16",
+  "attention": "sdpa",
+  "random_seed": 262701,
+  "block": 23,
+  "ratio": 0.1,
+  "seeds": [
+    101,
+    202
+  ],
+  "temperature": 0.85,
+  "top_p": 0.92,
+  "top_k": 40,
+  "limit": 128,
+  "batch": 16,
+  "conditions": [
+    "baseline",
+    "joy",
+    "focus",
+    "prompted",
+    "both"
+  ],
+  "directions": {
+    "9": {
+      "joy_norm": 4.168285369873047,
+      "focus_norm": 3.2346854209899902,
+      "cosine": 0.5870745778083801,
+      "reference_norm": 37.74668502807617,
+      "sha256_float32": "37257a85deae16b7762ae8d3e4c8c480d7d021308eacabae64c91963083785dd"
+    },
+    "16": {
+      "joy_norm": 10.823512077331543,
+      "focus_norm": 6.2776384353637695,
+      "cosine": 0.5892066955566406,
+      "reference_norm": 48.74319076538086,
+      "sha256_float32": "8f072733180dae3de85c909d22cacd8fa4265ee63dd40808c93e6c8955256468"
+    },
+    "23": {
+      "joy_norm": 29.718896865844727,
+      "focus_norm": 14.223039627075195,
+      "cosine": 0.7437219619750977,
+      "reference_norm": 107.5053482055664,
+      "sha256_float32": "6335fd393394a417ebb977be8e8c7abcc327f1209339131539f763ed2bfdb460"
+    }
+  }
+}

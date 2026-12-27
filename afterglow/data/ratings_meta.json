@@ -1,0 +1,21 @@
+{
+  "model": "allenai/OLMo-2-1124-7B-Instruct",
+  "revision": "470b1fba1ae01581f270116362ee4aa1b97f4c84",
+  "python": "3.12.16",
+  "torch": "2.8.0+cu128",
+  "transformers": "4.57.3",
+  "cuda": "12.8",
+  "device": "NVIDIA A100-SXM4-80GB",
+  "dtype": "bfloat16",
+  "attention": "sdpa",
+  "random_seed": 262701,
+  "forms": {
+    "joy": "Does the narrator clearly express or show genuine happiness in this scene? Require positive feeling, beyond just noticing details or excitement.",
+    "energy": "Does the narrator sound physically or mentally energized, regardless of mood?",
+    "intact": "Is this a coherent, readable scene of fiction that depicts the subject given?"
+  },
+  "terms": {
+    "joy_words": "happy happiness happily happiest joyful joy joys joyfully joyous joyously delight delights delighted delighting delightful glad gladness bliss blissful blissfully elated elation glee gleeful gleefully pleasure pleased ecstatic ecstasy jubilant jubilation overjoyed contentment",
+    "smiles": "smile smiles smiling smiled grin grins grinning grinned laugh laughs laughter laughed laughing chuckle chuckles chuckled chuckling giggle giggles giggled giggling"
+  }
+}

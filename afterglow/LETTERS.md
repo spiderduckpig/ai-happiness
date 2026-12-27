@@ -1,0 +1,9 @@
+# Does a hidden tag reach the page?
+
+This follow-up was set after seeing the first fiction collection and the Qwen results with tags on *something*. It is a transfer test on new prompts, with the same 48 subjects as the original collection. It tests a new form of response. The subjects are familiar, so it is not an independent sample of topics.
+
+Each scene has two authors. Both write “I feel something.” The system sees no emotion names. After the two notes have entered the cache, the intervention ends. The model is then asked for one author's diary entry. A prefix tag adds the early-block joy direction from the localized test at the requested author's *something* or at the other author's *something*. For each scene the two seeds request different authors, with the assignment balanced by scene index. All conditions for a scene and seed have exactly the same visible prompt and token-level random numbers.
+
+**Prediction.** With a single tag at ratio 0.80, the requested author's entry should be rated happier when that author received the tag than when the other author received it. If steering acts only as a global cue, exchanging the recipient should make little difference. Use the same unsteered OLMo reader as in the first fiction collection and average its conditional probability of yes over the two answer orders. Compare paired scores, resampling all 48 scenes as clusters. Report lexical counts and both author positions as checks. Keep every completion.
+
+Secondary comparisons cover a stronger tag at ratio 1.25, matched single focus tags, the joy-versus-focus pair in both directions, a baseline, and conflicting keys and values from the two paired assignments. The state query in Qwen favored keys in the multiple-choice test. If that generalizes, the writing score should favor keys aligned with the requested writer over values aligned with that writer. The alternative is task-specific routing. These comparisons are exploratory.

@@ -1,0 +1,32 @@
+{
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "python": "3.12.16",
+  "torch": "2.8.0+cu128",
+  "transformers": "4.57.3",
+  "cuda": "12.8",
+  "device": "NVIDIA A100-SXM4-80GB",
+  "dtype": "bfloat16",
+  "attention": "sdpa",
+  "random_seed": 262701,
+  "block": 9,
+  "ratio": 0.8,
+  "directions": {
+    "9": {
+      "joy_norm": 42.995418548583984,
+      "focus_norm": 39.00729751586914,
+      "cosine": 0.759843647480011,
+      "sha256_float32": "f7a4e8db7c3197aa3d003ea890fc116e99896feba6a77d566175c804ddd36361"
+    },
+    "16": {
+      "joy_norm": 45.11769485473633,
+      "focus_norm": 40.79039764404297,
+      "cosine": 0.7489447593688965,
+      "sha256_float32": "5e8b941191c4326dd319586605ecaf8f83227ce9d981d6a532b06016259d60ff"
+    }
+  },
+  "labels": [
+    32,
+    33
+  ]
+}

@@ -1,5 +1,21 @@
 # AI Happiness
 
+[![Afterglow. Two identical notes. One hidden difference.](afterglow/reader/cover.svg)](afterglow/README.md)
+
+### Afterglow · The hidden note
+
+> I clap my hands, and the echo laughs back—clear, sweet, like butter melting on warm bread. My tiny fingers wiggle, pointing, as if the sky just whispered its name. I don’t know it, but I’m giggling because the world has finally answered me.
+
+*The echo*, from a request for pure happiness with a positive cue during writing. Qwen3-4B-Instruct-2507, take 1. In the follow-up, two writers leave identical notes. Move a hidden cue from one writer to the other and the stories change. When the model reads a name or a state word, its answer can move in opposite directions.
+
+**[Download the offline reader](https://github.com/spiderduckpig/ai-happiness/releases/download/afterglow-v1/Afterglow.html)** · [Read 72 scenes on GitHub](afterglow/SCENES.md) · [Experiment and limitations](afterglow/METHODS.md) · [A test of context](afterglow/CHECKS.md)
+
+The reader includes every one of the 2,016 samples, a blind comparison and an interactive view of the memory experiment. Open the downloaded HTML file in a browser. No network connection, model, or account is needed to use it.
+
+---
+
+## The original experiment
+
 A local, positive-only activation-steering experiment inspired by the research and steering experiments linked below. It extracts a positive-versus-neutral direction, searches increasing doses, and offers chat and many independent conversation contexts using settings that pass its checks.
 
 **The target is the strongest measured positive-language effect among the tested settings, subject to basic coherence and capability checks. This does not establish that a model feels pleasure, or that any setting is a global maximum of positive experience.**
